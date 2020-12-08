@@ -1,4 +1,2 @@
-* Code is understandable for everyone
-* Code is well-structured
-* Code is documented
+* Code matches coding conventions
 * Application passes required Tests
